@@ -76,15 +76,39 @@
     // } 
 
     // trainagle opposite pattern
+    // void main(){
+    //     int n= 4;
+    //     for(int row=1;row<=5;row++){
+    //         for(int col=1;col<=row-1;col++){
+    //             System.out.print("  ");
+    //         }
+    //         for(int col=1;col<=2*n-2*row+1;col++){
+    //             System.out.print("* ");
+    //         }
+    //         System.out.println();
+    //     }
+    // 
+    // hallow sqaure pattern
     void main(){
-        int n= 4;
-        for(int row=1;row<=5;row++){
-            for(int col=1;col<=row-1;col++){
-                System.out.print("  ");
+        int n=4;
+        for(int row=1;row<=n;row++){
+            // for each row -> 6columns
+            for(int col=1;col<=6;col++){
+                if(row==1|| row==n){
+                    System.out.print("* ");
+                }
+                else{
+                    // middle rows
+                    if(col==1||col==6){
+                        System.out.print("* ");
+                    }
+                    else{
+                        // middle columns
+                        System.out.print("  ");
+                    }
+                }
             }
-            for(int col=1;col<=2*n-2*row+1;col++){
-                System.out.print("* ");
-            }
+            // move to next row
             System.out.println();
         }
     }
