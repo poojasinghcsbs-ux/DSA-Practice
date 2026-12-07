@@ -87,7 +87,9 @@
     //         }
     //         System.out.println();
     //     }
-    // 
+   
+
+    
     // hallow sqaure pattern
     void main(){
         int n=4;
