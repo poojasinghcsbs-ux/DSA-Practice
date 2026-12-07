@@ -91,26 +91,54 @@
 
     
     // hallow sqaure pattern
+    // void main(){
+    //     int n=4;
+    //     for(int row=1;row<=n;row++){
+    //         // for each row -> 6columns
+    //         for(int col=1;col<=6;col++){
+    //             if(row==1|| row==n){
+    //                 System.out.print("* ");
+    //             }
+    //             else{
+    //                 // middle rows
+    //                 if(col==1||col==6){
+    //                     System.out.print("* ");
+    //                 }
+    //                 else{
+    //                     // middle columns
+    //                     System.out.print("  ");
+    //                 }
+    //             }
+    //         }
+    //         // move to next row
+    //         System.out.println();
+    //     }
+    // }
+    
+
     void main(){
-        int n=4;
-        for(int row=1;row<=n;row++){
-            // for each row -> 6columns
-            for(int col=1;col<=6;col++){
-                if(row==1|| row==n){
-                    System.out.print("* ");
-                }
-                else{
-                    // middle rows
-                    if(col==1||col==6){
-                        System.out.print("* ");
-                    }
-                    else{
-                        // middle columns
-                        System.out.print("  ");
-                    }
-                }
-            }
-            // move to next row
-            System.out.println();
+       int n = 10; 
+       for(int row = 1; row <= n; row++){
+        // for each row -> variable columns
+       if(row==1 || row == 2 || row == n){
+        for (int col=1;col <= row; col++){
+            System.out.print("* ");
         }
+       } 
+       else{
+        // middle rows
+        // 1*
+        System.out.print("* ");
+        // (row-2)spaces
+        for(int col=1;col<=(row-2);col++){
+            System.out.print("  ");
+        }
+
+        System.out.print("* ");
+       }
+    //    move to next line
+    System.out.println(" ");
+       }
+
     }
+    
