@@ -1,0 +1,41 @@
+name: Sync NeetCode submissions
+
+on:
+  schedule:
+    - cron: "23,53 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-neetcode-submissions
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out DSA-Practice
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Mirror NeetCode submissions
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp_dir="$(mktemp -d)"
+          git clone --depth 1 https://github.com/poojasinghcsbs-ux/neetcode-submissions.git "$tmp_dir/source"
+          mkdir -p neetcode
+          rsync -a --exclude='.git/' "$tmp_dir/source/" neetcode/
+          git add --all -- neetcode/
+          if git diff --cached --quiet; then
+            echo "No NeetCode changes to sync."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync NeetCode submissions"
+          git push origin HEAD:main
