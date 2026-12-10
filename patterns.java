@@ -116,29 +116,29 @@
     // }
     
 
-    void main(){
-       int n = 10; 
-       for(int row = 1; row <= n; row++){
-        // for each row -> variable columns
-       if(row==1 || row == 2 || row == n){
-        for (int col=1;col <= row; col++){
-            System.out.print("* ");
-        }
-       } 
-       else{
-        // middle rows
-        // 1*
-        System.out.print("* ");
-        // (row-2)spaces
-        for(int col=1;col<=(row-2);col++){
-            System.out.print("  ");
-        }
+    // void main(){
+    //    int n = 10; 
+    //    for(int row = 1; row <= n; row++){
+    //     // for each row -> variable columns
+    //    if(row==1 || row == 2 || row == n){
+    //     for (int col=1;col <= row; col++){
+    //         System.out.print("* ");
+    //     }
+    //    } 
+    //    else{
+    //     // middle rows
+    //     // 1*
+    //     System.out.print("* ");
+    //     // (row-2)spaces
+    //     for(int col=1;col<=(row-2);col++){
+    //         System.out.print("  ");
+    //     }
 
-        System.out.print("* ");
-       }
-    //    move to next line
-    System.out.println(" ");
-       }
+    //     System.out.print("* ");
+    //    }
+    // //    move to next line
+    // System.out.println(" ");
+    //    }
 
-    }
+    // }
     
