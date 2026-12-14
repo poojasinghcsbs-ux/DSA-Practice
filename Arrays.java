@@ -33,11 +33,23 @@ public class Arrays {
 
 
         // examples of array
-        int marks[] = {80, 70, 90, 60, 85};
+        // int marks[] = {80, 70, 90, 60, 85};
 
-        System.out.println(marks[0]);
-        System.out.println(marks[1]);
-        System.out.println(marks[2]);
+        // System.out.println(marks[0]);
+        // System.out.println(marks[1]);
+        // System.out.println(marks[2]);
+
+
+        // example 2
+        int arr[] = new int[3];
+
+        arr[0] = 10;
+        arr[1] = 20;
+        arr[2] = 30;
+
+        System.out.println(arr[0]);
+        System.out.println(arr[1]);
+        System.out.println(arr[2]);
 
     }
 }
