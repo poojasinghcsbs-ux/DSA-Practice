@@ -1,9 +1,4 @@
-// void main(){
-//     int arr[];
-//     arr = new int[3];
-//     int brr [] = {1,2,3};
-//     System.out.println("accessing the index of array" + "  " + arr[2]);
-// }
+
 // void main(){
 //     int arr[] = new int[3];
 
@@ -47,9 +42,14 @@ public class Arrays {
         arr[1] = 20;
         arr[2] = 30;
 
-        System.out.println(arr[0]);
-        System.out.println(arr[1]);
-        System.out.println(arr[2]);
+        // System.out.println(arr[0]);
+        // System.out.println(arr[1]);
+        // System.out.println(arr[2]);
+
+        int n = arr.length;
+        for(int index=0;index <= n-1;index++){
+            System.out.println(index);
+        }
 
     }
 }
