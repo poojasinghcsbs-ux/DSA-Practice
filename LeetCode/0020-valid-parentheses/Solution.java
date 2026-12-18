@@ -11,7 +11,11 @@ class Solution {
                 arr[top] = ch;
             }
             else {
+
                 if (top == -1) {
+                    return false;
+                }
+                if (top == -1){
                     return false;
                 }
 
